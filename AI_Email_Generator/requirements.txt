@@ -1,0 +1,6 @@
+# Python 3.11 or newer is required by the Gemini integration.
+langgraph>=1.2,<2.0
+langchain>=1.0,<2.0
+langchain-google-genai>=4.5,<5.0
+streamlit>=1.50,<2.0
+python-dotenv>=1.2,<2.0

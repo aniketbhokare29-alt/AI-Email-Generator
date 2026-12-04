@@ -1,0 +1,20 @@
+# Secrets and local environment configuration
+.env
+.env.*
+!.env.example
+
+# Python artifacts and virtual environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Tool and editor artifacts
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.streamlit/secrets.toml
+.vscode/
+.idea/
